@@ -4,6 +4,20 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Day Trader: tu mesa de trading dentro de Claude (11 skills para Claude Code)
+
+Once skills de Jake Schincariol para **Claude Code** (plan de pago de Claude), cada una con el trabajo de un trader: una mira casi 6.000 gráficas de la bolsa de EE. UU. en cinco minutos, otra lee las noticias, otras te dicen cuándo entrar y cuándo salir, otra vigila lo que compran los políticos de EE. UU. y la más loca, antes de que compres, se imagina 10.000 futuros para esa acción y te dice si tienes ventaja o estás apostando. No compran nada sin tu sí y vienen en modo prueba.
+
+Probadas con un viernes de bolsa de verdad (20-11-2026): de 119 acciones que se disparaban, solo vio ventaja en 3. No es un consejo de inversión.
+
+Guía con cómo montarlo, qué pedirle a cada una y lo honesto: GUIA_PENDIENTE
+
+| Proyecto | Descarga |
+|---|---|
+| **day-trader** (la carpeta `mesa-de-trading`, lista para abrir en Claude Code; hace falta Python 3) | [mesa-de-trading.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v24/mesa-de-trading.zip) |
+
+Son las [11 skills de Day Trader](https://github.com/Jakeschincariol/day-trader-skill) (MIT, commit 3d0f4ef), sin cambios y con su `LICENSE`, ya colocadas en `.claude/skills/`. Solo lleva un `LEEME.md` en español.
+
 ## Enrutador para Codex: el mismo trabajo gastando la mitad de límite
 
 Una skill mía, en español, para **Codex de OpenAI** (la app de Codex o la terminal). Escribes `$enrutador` y la tarea, y el modelo que tienes elegido (lo normal, GPT-6.2 Sol) hace de jefe: decide, encarga, comprueba y contesta. El trabajo pesado (leer o resumir documentos largos, programar, arreglar fallos) se lo encarga a **GPT-6 Luna**, unas 20 veces más barata. Si Luna falla la comprobación dos veces, sube a **GPT-6.1 Terra** y, si tampoco, lo termina el jefe. Lo corto lo hace el jefe solo. En la primera línea de la respuesta te dice quién ha hecho qué.
