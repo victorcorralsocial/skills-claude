@@ -10,7 +10,7 @@ Once skills de Jake Schincariol para **Claude Code** (plan de pago de Claude), c
 
 Probadas con un viernes de bolsa de verdad (20-11-2026): de 119 acciones que se disparaban, solo vio ventaja en 3. No es un consejo de inversión.
 
-Guía con cómo montarlo, qué pedirle a cada una y lo honesto: GUIA_PENDIENTE
+Guía con cómo montarlo, qué pedirle a cada una y lo honesto: https://claude.ai/artifact/FTMg7ddCCss7P8nWLBgthP
 
 | Proyecto | Descarga |
 |---|---|
