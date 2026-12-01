@@ -10,6 +10,8 @@ Una skill para **Claude Code** (plan de pago de Claude): le pegas el anuncio de 
 
 Probada el 25 y el 30-11-2026 con dos anuncios reales de València: 3 min 44 s de principio a fin; nota 67/100, «negocia», con la comisión de la agencia que pagaba el comprador encontrada en la letra pequeña.
 
+Guía con cómo instalarla, cómo pedírsela (comprar o vender) y mi prueba: https://claude.ai/artifact/PGbCx3uomUW8xDAH5Jam19
+
 | Skill | Descarga |
 |---|---|
 | **valorar-piso** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [valorar-piso.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v25/valorar-piso.zip) |
