@@ -4,6 +4,21 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Valorar un piso con Claude (España)
+
+Una skill para **Claude Code** (plan de pago de Claude): le pegas el anuncio de un piso y **cinco agentes a la vez** lo estudian: uno lo compara con pisos parecidos de la zona, otro mira el barrio, otro hace las cuentas (gastos de compra, hipoteca y alquiler), otro lee el mercado y el último revisa el piso y su anuncio. Consulta el **Catastro** (público, sin datos del dueño), le pone una nota de 0 a 100, te dice cuánto vale, cuánto ofrecer y hasta dónde subir, y te deja un **informe PDF de 6 páginas**. Sirve para comprar y para vender. **No es una tasación oficial**: es una valoración orientativa con datos públicos.
+
+Probada el 25 y el 30-11-2026 con dos anuncios reales de València: 3 min 44 s de principio a fin; nota 67/100, «negocia», con la comisión de la agencia que pagaba el comprador encontrada en la letra pequeña.
+
+| Skill | Descarga |
+|---|---|
+| **valorar-piso** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [valorar-piso.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v25/valorar-piso.zip) |
+
+Basada en [ai-realestate-claude](https://github.com/zubair-trabzada/ai-realestate-claude) de Zubair Trabzada (MIT), que está hecha para EE. UU. y aquí no arrancaba: rehecha para España (Catastro, ITP por comunidad, euros, metros y el informe en español). Su `LICENSE` va dentro.
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `valorar-piso` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code y escribe `/valorar-piso Quiero comprar este piso. Te pego el anuncio:` y pega el texto del anuncio (en la página del anuncio: seleccionar todo, copiar y pegar).
+
 ## Day Trader: tu mesa de trading dentro de Claude (11 skills para Claude Code)
 
 Once skills de Jake Schincariol para **Claude Code** (plan de pago de Claude), cada una con el trabajo de un trader: una mira casi 6.000 gráficas de la bolsa de EE. UU. en cinco minutos, otra lee las noticias, otras te dicen cuándo entrar y cuándo salir, otra vigila lo que compran los políticos de EE. UU. y la más loca, antes de que compres, se imagina 10.000 futuros para esa acción y te dice si tienes ventaja o estás apostando. No compran nada sin tu sí y vienen en modo prueba.
