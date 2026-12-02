@@ -4,6 +4,23 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## MiroFish en tu ordenador: gente que no existe opina de tu negocio
+
+No es una skill: es lo que hace falta para usar **MiroFish** gratis en tu Mac, con su versión local [MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) (sin claves ni cuentas). Le das un documento con tu idea de negocio, se inventa a la gente que la rodea (clientes, la competencia, una asociación, Hacienda…), la suelta en un Twitter y un foro de mentira a discutir y al final te deja un informe y te deja hablar con cualquiera de ellos. **No son clientes de verdad**: sirve para ver por dónde te pueden atacar, no para fiarte de lo que dicen.
+
+Probado del 25-11 al 02-12-2026 en un Mac M4 con 24 GB: una gestoría por WhatsApp inventada, 27 personas, 25 rondas, 218 mensajes en español y unas 2 h de punta a punta. Con el modelo gratis acaban casi todos de acuerdo y alguno se lía de personaje.
+
+| Archivo | Descarga |
+|---|---|
+| **Plantilla del documento de tu idea** (con la pregunta para pegar en MiroFish) | [plantilla-tu-idea.md](https://github.com/victorcorralsocial/skills-claude/releases/download/v26/plantilla-tu-idea.md) |
+| **Ejemplo:** la gestoría por WhatsApp de mi prueba | [ejemplo-gestoria-whatsapp.md](https://github.com/victorcorralsocial/skills-claude/releases/download/v26/ejemplo-gestoria-whatsapp.md) |
+| **Arrancar y parar** (Mac; van dentro de la carpeta `MiroFish-Offline`) | [arrancar.sh](https://github.com/victorcorralsocial/skills-claude/releases/download/v26/arrancar.sh) · [parar.sh](https://github.com/victorcorralsocial/skills-claude/releases/download/v26/parar.sh) |
+
+MiroFish es de [666ghj](https://github.com/666ghj/MiroFish) y la versión local, de [nikmcfly](https://github.com/nikmcfly/MiroFish-Offline), las dos con licencia AGPL-3.0. Aquí no va su código: solo la plantilla, el ejemplo y dos scripts míos para encenderlo y apagarlo.
+
+### Cómo se instala
+Hace falta Homebrew y Docker Desktop. Los pasos, en la carpeta [`mirofish`](mirofish/README.md). Tarda unos 30 min, casi todo en bajar el modelo de IA (4,7 GB). Después: `./arrancar.sh`, abre la web y sube tu documento.
+
 ## Valorar un piso con Claude (España)
 
 Una skill para **Claude Code** (plan de pago de Claude): le pegas el anuncio de un piso y **cinco agentes a la vez** lo estudian: uno lo compara con pisos parecidos de la zona, otro mira el barrio, otro hace las cuentas (gastos de compra, hipoteca y alquiler), otro lee el mercado y el último revisa el piso y su anuncio. Consulta el **Catastro** (público, sin datos del dueño), le pone una nota de 0 a 100, te dice cuánto vale, cuánto ofrecer y hasta dónde subir, y te deja un **informe PDF de 6 páginas**. Sirve para comprar y para vender. **No es una tasación oficial**: es una valoración orientativa con datos públicos.
