@@ -10,6 +10,8 @@ No es una skill: es lo que hace falta para usar **MiroFish** gratis en tu Mac, c
 
 Probado del 25-11 al 02-12-2026 en un Mac M4 con 24 GB: una gestoría por WhatsApp inventada, 27 personas, 25 rondas, 218 mensajes en español y unas 2 h de punta a punta. Con el modelo gratis acaban casi todos de acuerdo y alguno se lía de personaje.
 
+Guía con cómo instalarlo (a mano o con un mensaje para Claude Code), cómo usarlo y lo que sale mal: https://claude.ai/artifact/VFn1Mtu9KE3hP77ufZE8P1
+
 | Archivo | Descarga |
 |---|---|
 | **Plantilla del documento de tu idea** (con la pregunta para pegar en MiroFish) | [plantilla-tu-idea.md](https://github.com/victorcorralsocial/skills-claude/releases/download/v26/plantilla-tu-idea.md) |
