@@ -4,6 +4,19 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Revisar un presupuesto de reforma con Claude (España)
+
+Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas el PDF o la foto del presupuesto de tu reforma y **cinco agentes a la vez** lo revisan: uno mira los precios partida a partida frente a precios de referencia públicos, otro lo que falta (escombros, licencia, boletín…), otro el IVA y los papeles, otro las condiciones (adelanto, plazos, garantía) y el último qué comprobar de la empresa. Comprueba las cuentas con un script, le pone una nota de 0 a 100 con su veredicto (**firma**, **negocia** o **pide otro presupuesto**), te dice qué sobra con su cifra, qué negociar y qué preguntarle al albañil, y te deja un **informe PDF de 6 páginas**. **No sustituye a un aparejador ni a un abogado**: es una revisión orientativa.
+
+Probada el 02-12-2026 con un presupuesto de ejemplo de baño y cocina (empresa inventada, 18.803,86 €): 5 min 1 s; nota 46/100, «pide otro presupuesto», con una partida cobrada dos veces, la mitad por adelantado sin fecha y un descuento por pagar en efectivo que, desde el 1 de diciembre de 2026, te quita el IVA reducido.
+
+| Skill | Descarga |
+|---|---|
+| **revisar-presupuesto** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [revisar-presupuesto.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v27/revisar-presupuesto.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `revisar-presupuesto` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en la carpeta donde tengas el presupuesto y escribe `/revisar-presupuesto Me han pasado este presupuesto para reformar el baño y la cocina: presupuesto.pdf` (con tu obra y el nombre de tu archivo).
+
 ## MiroFish en tu ordenador: gente que no existe opina de tu negocio
 
 No es una skill: es lo que hace falta para usar **MiroFish** gratis en tu Mac, con su versión local [MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) (sin claves ni cuentas). Le das un documento con tu idea de negocio, se inventa a la gente que la rodea (clientes, la competencia, una asociación, Hacienda…), la suelta en un Twitter y un foro de mentira a discutir y al final te deja un informe y te deja hablar con cualquiera de ellos. **No son clientes de verdad**: sirve para ver por dónde te pueden atacar, no para fiarte de lo que dicen.
