@@ -10,6 +10,8 @@ Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas el 
 
 Probada el 02-12-2026 con un presupuesto de ejemplo de baño y cocina (empresa inventada, 18.803,86 €): 5 min 1 s; nota 46/100, «pide otro presupuesto», con una partida cobrada dos veces, la mitad por adelantado sin fecha y un descuento por pagar en efectivo que, desde el 1 de diciembre de 2026, te quita el IVA reducido.
 
+Guía con cómo instalarla, cómo pasarle tu presupuesto y mi prueba: https://claude.ai/artifact/EztUTMVFGgCxNUJgk31bSq
+
 | Skill | Descarga |
 |---|---|
 | **revisar-presupuesto** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [revisar-presupuesto.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v27/revisar-presupuesto.zip) |
