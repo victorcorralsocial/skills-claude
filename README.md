@@ -10,6 +10,8 @@ Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas tus
 
 Probada el 06-12-2026 con los papeles de una familia inventada de Valencia (8 cosas que hacer y 7 trampas escondidas): las 8 y ninguna trampa, 3.401 € menos en la renta si lo hacen antes del 31, en 6 min 39 s.
 
+Guía con cómo instalarla, qué papeles pasarle, la chuleta de lo que se puede hacer antes del 31 y mi prueba: https://claude.ai/artifact/Q4tRpmRZ3G63JmxCx2ZddX
+
 | Skill | Descarga |
 |---|---|
 | **pagar-menos-renta** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [pagar-menos-renta.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v28/pagar-menos-renta.zip) |
