@@ -4,6 +4,19 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Pagar menos en la renta: lo que se hace antes del 31 de diciembre (España)
+
+Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas tus papeles (nóminas, fondos, facturas, la renta del año pasado) y **cinco agentes a la vez** miran qué puedes hacer **antes del 31 de diciembre** para pagar menos en la renta de 2026: planes de pensiones (también el de tu empresa), inversiones en pérdidas, obras de eficiencia energética, familia y donativos, y las deducciones de tu comunidad. Calcula el impuesto con un script (escala estatal y autonómica) con y sin cada medida, te dice cuánto baja cada cosa y antes de qué fecha, lo que no te toca y por qué, te deja escritos los mensajes para la gestora, el banco o el técnico y un **informe PDF de 6 páginas**. **No sustituye a un asesor fiscal**: es una revisión orientativa, solo para el régimen común (no Navarra ni el País Vasco).
+
+Probada el 06-12-2026 con los papeles de una familia inventada de Valencia (8 cosas que hacer y 7 trampas escondidas): las 8 y ninguna trampa, 3.401 € menos en la renta si lo hacen antes del 31, en 6 min 39 s.
+
+| Skill | Descarga |
+|---|---|
+| **pagar-menos-renta** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [pagar-menos-renta.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v28/pagar-menos-renta.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `pagar-menos-renta` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en la carpeta donde tengas tus papeles y escribe `/pagar-menos-renta Somos una pareja de [tu comunidad] con dos hijos de [edades]. Mira qué podemos hacer antes del 31 de diciembre para pagar menos en la renta. Los papeles están todos en esta carpeta.`
+
 ## Revisar un presupuesto de reforma con Claude (España)
 
 Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas el PDF o la foto del presupuesto de tu reforma y **cinco agentes a la vez** lo revisan: uno mira los precios partida a partida frente a precios de referencia públicos, otro lo que falta (escombros, licencia, boletín…), otro el IVA y los papeles, otro las condiciones (adelanto, plazos, garantía) y el último qué comprobar de la empresa. Comprueba las cuentas con un script, le pone una nota de 0 a 100 con su veredicto (**firma**, **negocia** o **pide otro presupuesto**), te dice qué sobra con su cifra, qué negociar y qué preguntarle al albañil, y te deja un **informe PDF de 6 páginas**. **No sustituye a un aparejador ni a un abogado**: es una revisión orientativa.
