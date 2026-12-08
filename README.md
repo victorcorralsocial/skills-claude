@@ -10,6 +10,8 @@ Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le dices una
 
 Probada el 06-12-2026 con seis acciones de verdad (Inditex, Santander contra BBVA, Iberdrola, ASML y Nvidia). Con Nvidia, que había caído un 43 % desde máximos: 2 a favor, 8 a la espera y 3 en contra, «buena empresa, precio exigente», en 6 min 43 s.
 
+Guía con cómo instalarla, qué mira cada uno de los 13, cómo leer el veredicto, el prompt para hacerlo sin Claude Code y mis pruebas: https://claude.ai/artifact/8xswaiMC1PcaVneC6iWY1P
+
 | Skill | Descarga |
 |---|---|
 | **inversores-legendarios** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [inversores-legendarios.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v29/inversores-legendarios.zip) |
