@@ -4,6 +4,19 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## 13 inversores legendarios dentro de Claude (bolsa de España, Europa y EE. UU.)
+
+Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le dices una empresa (Inditex, Santander, Nvidia, ASML…) y Claude baja sus cuentas y su cotización de esta semana de fuentes públicas (sin claves), las contrasta con otra fuente, calcula unas 25 métricas con un script y **cinco agentes a la vez** la miran con los métodos publicados de **13 inversores**: Graham, Buffett, Munger, Burry, Pabrai, García Paramés, Lynch, Fisher, Cathie Wood, Druckenmiller, Ackman, Taleb y Damodaran. Cada uno vota por separado (a favor, a la espera o en contra), pueden discrepar, y un gestor da el veredicto del consejo, lo que lo cambiaría y un **informe PDF de 7 páginas**. **No es asesoramiento financiero**: es un análisis educativo, y los trece no son ellos, sino sus métodos publicados.
+
+Probada el 06-12-2026 con seis acciones de verdad (Inditex, Santander contra BBVA, Iberdrola, ASML y Nvidia). Con Nvidia, que había caído un 43 % desde máximos: 2 a favor, 8 a la espera y 3 en contra, «buena empresa, precio exigente», en 6 min 43 s.
+
+| Skill | Descarga |
+|---|---|
+| **inversores-legendarios** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [inversores-legendarios.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v29/inversores-legendarios.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `inversores-legendarios` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en una carpeta para tus análisis y escribe `/inversores-legendarios Analiza Inditex. ¿Qué dirían de ella los 13 inversores?`
+
 ## Pagar menos en la renta: lo que se hace antes del 31 de diciembre (España)
 
 Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas tus papeles (nóminas, fondos, facturas, la renta del año pasado) y **cinco agentes a la vez** miran qué puedes hacer **antes del 31 de diciembre** para pagar menos en la renta de 2026: planes de pensiones (también el de tu empresa), inversiones en pérdidas, obras de eficiencia energética, familia y donativos, y las deducciones de tu comunidad. Calcula el impuesto con un script (escala estatal y autonómica) con y sin cada medida, te dice cuánto baja cada cosa y antes de qué fecha, lo que no te toca y por qué, te deja escritos los mensajes para la gestora, el banco o el técnico y un **informe PDF de 6 páginas**. **No sustituye a un asesor fiscal**: es una revisión orientativa, solo para el régimen común (no Navarra ni el País Vasco).
