@@ -4,6 +4,23 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Tu contable dentro de Claude: los tickets del mes, listos para el gestor (España)
+
+Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas la carpeta con las fotos y los PDF de tus tickets y facturas del mes y **cuatro agentes a la vez** los revisan: uno relee cada documento y dice si vale como factura, otro calcula el IVA que puedes deducir en el 303, otro si desgrava en la renta y en qué categoría, y el último lo que falta, con los mensajes para los proveedores ya escritos. Rehace el IVA de cada línea con un script, quita duplicados, encuentra facturas a nombre de otro y te deja un **Excel de 5 hojas** con el libro registro de facturas recibidas como la plantilla de la Agencia Tributaria. **No sustituye a tu gestor**: es una preparación para autónomos en estimación directa (territorio común).
+
+Parte de la idea de [invoice-organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer) (ComposioHQ, Apache 2.0), rehecha desde cero para España: no copia su texto ni su código.
+
+Probada el 10-12-2026 con el mes de una diseñadora inventada (14 tickets y facturas con nueve trampas escondidas): las nueve, ninguna inventada, y 53,70 € de IVA deducible, lo mismo que la solución hecha a mano, en 5 min 17 s.
+
+Guía con cómo instalarla, cómo usarla, qué pedir en cada ticket, mi prueba y el prompt para hacerlo sin Claude Code: GUIA_PENDIENTE
+
+| Skill | Descarga |
+|---|---|
+| **contable** (hace falta Python 3; el Excel lo hace sin instalar nada más) | [contable.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v31/contable.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `contable` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en la carpeta de tus tickets y escribe `/contable Te paso los tickets y facturas de noviembre (están en esta carpeta). Déjamelo listo para la gestoría. Soy [a qué te dedicas] autónomo, mi NIF es [tu NIF]. [El coche y el móvil los uso también para lo personal.]`
+
 ## 13 inversores legendarios dentro de Claude (bolsa de España, Europa y EE. UU.)
 
 Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le dices una empresa (Inditex, Santander, Nvidia, ASML…) y Claude baja sus cuentas y su cotización de esta semana de fuentes públicas (sin claves), las contrasta con otra fuente, calcula unas 25 métricas con un script y **cinco agentes a la vez** la miran con los métodos publicados de **13 inversores**: Graham, Buffett, Munger, Burry, Pabrai, García Paramés, Lynch, Fisher, Cathie Wood, Druckenmiller, Ackman, Taleb y Damodaran. Cada uno vota por separado (a favor, a la espera o en contra), pueden discrepar, y un gestor da el veredicto del consejo, lo que lo cambiaría y un **informe PDF de 7 páginas**. **No es asesoramiento financiero**: es un análisis educativo, y los trece no son ellos, sino sus métodos publicados.
