@@ -12,7 +12,7 @@ Parte de la idea de [invoice-organizer](https://github.com/ComposioHQ/awesome-cl
 
 Probada el 10-12-2026 con el mes de una diseñadora inventada (14 tickets y facturas con nueve trampas escondidas): las nueve, ninguna inventada, y 53,70 € de IVA deducible, lo mismo que la solución hecha a mano, en 5 min 17 s.
 
-Guía con cómo instalarla, cómo usarla, qué pedir en cada ticket, mi prueba y el prompt para hacerlo sin Claude Code: GUIA_PENDIENTE
+Guía con cómo instalarla, cómo usarla, qué pedir en cada ticket, mi prueba y el prompt para hacerlo sin Claude Code: https://claude.ai/artifact/Soy6LZh2ydUYapd2Ws9Y6M
 
 | Skill | Descarga |
 |---|---|
