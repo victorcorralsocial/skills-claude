@@ -21,6 +21,23 @@ Guía con cómo instalarla, cómo usarla, qué pedir en cada ticket, mi prueba y
 ### Cómo se instala
 Descomprime el zip y copia la carpeta `contable` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en la carpeta de tus tickets y escribe `/contable Te paso los tickets y facturas de noviembre (están en esta carpeta). Déjamelo listo para la gestoría. Soy [a qué te dedicas] autónomo, mi NIF es [tu NIF]. [El coche y el móvil los uso también para lo personal.]`
 
+## El analista de un banco de inversión dentro de Claude (bolsa de España, Europa y EE. UU.)
+
+Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le dices una empresa que cotiza (Inditex, Iberdrola, Nvidia, Apple…) y Claude baja su cotización y sus cuentas de fuentes públicas (sin claves), busca sus últimos resultados oficiales y **cuatro analistas a la vez** hacen el trabajo de un banco: los resultados, la comparación con la competencia, la valoración con un modelo DCF en tres escenarios y los riesgos y las fechas que vienen. Un jefe de análisis revisa que todo cuadre y escribe una **nota en PDF de 6 páginas** en español, con el modelo DCF en Excel. **Sin recomendación de compra ni precio objetivo. No es asesoramiento financiero.**
+
+Parte de las skills oficiales de Anthropic para la banca ([anthropics/financial-services](https://github.com/anthropics/financial-services), Apache 2.0): sus métodos (`earnings-analysis`, `comps-analysis`, `dcf-model`, `thesis-tracker` y `catalyst-calendar`) van sin cambios en `referencias/metodos-anthropic/`, con su licencia y su procedencia (`NOTICE.md`). La skill, los scripts y la nota en español son míos (MIT).
+
+Probada el 10-12-2026 con Nvidia (6 min 41 s: el jefe de análisis corrigió a un analista que tenía una noticia vieja) y con Inditex (cifras iguales a las oficiales del 02-12-2026).
+
+Guía con cómo instalarla, cómo usarla, cómo leer la nota, las skills oficiales de Anthropic, el prompt para hacerlo sin Claude Code y mis pruebas: https://claude.ai/artifact/5F1DGeeqwwyEpf42HSdQsM
+
+| Skill | Descarga |
+|---|---|
+| **analista-de-banco** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [analista-de-banco.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v30/analista-de-banco.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `analista-de-banco` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en una carpeta para tus análisis y escribe `/analista-de-banco Nvidia. Hazme la nota de sus últimos resultados como un analista de un banco de inversión.`
+
 ## 13 inversores legendarios dentro de Claude (bolsa de España, Europa y EE. UU.)
 
 Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le dices una empresa (Inditex, Santander, Nvidia, ASML…) y Claude baja sus cuentas y su cotización de esta semana de fuentes públicas (sin claves), las contrasta con otra fuente, calcula unas 25 métricas con un script y **cinco agentes a la vez** la miran con los métodos publicados de **13 inversores**: Graham, Buffett, Munger, Burry, Pabrai, García Paramés, Lynch, Fisher, Cathie Wood, Druckenmiller, Ackman, Taleb y Damodaran. Cada uno vota por separado (a favor, a la espera o en contra), pueden discrepar, y un gestor da el veredicto del consejo, lo que lo cambiaría y un **informe PDF de 7 páginas**. **No es asesoramiento financiero**: es un análisis educativo, y los trece no son ellos, sino sus métodos publicados.
