@@ -12,6 +12,8 @@ Escrita desde cero en español. Las ideas de qué buscar vienen de los escánere
 
 Probada en diciembre de 2026 con ocho skills, cuatro con trampas inertes copiadas de ataques reales: pilló las cuatro y no se inventó problemas en las limpias.
 
+Guía con cómo instalarla, cómo usarla, las 5 señales de alarma, mi prueba y las fuentes: https://claude.ai/artifact/5c19ffktKPRfpJdGLJFpGi
+
 | Skill | Descarga |
 |---|---|
 | **escudo** (hace falta Python 3; no instala nada ni se conecta a internet) | [escudo.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v33/escudo.zip) |
