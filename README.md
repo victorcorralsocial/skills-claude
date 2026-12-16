@@ -4,6 +4,21 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Escudo: revisa una skill antes de instalarla
+
+Una skill para **Claude Code** (y para la app de Claude) que lee otra skill o plugin entero **sin ejecutar nada**: el SKILL.md, el README, los scripts, los archivos aparte, lo que va en base64 y los caracteres invisibles. **Cuatro revisores a la vez** miran los comandos, adónde van tus datos, los permisos que pide y si se parece a ataques documentados, y te dice en llano si **instalarla, instalarla con cuidado o no instalarla**, con el archivo y la línea. **No es una garantía al 100 %**: instala solo de fuentes que conozcas y vuelve a revisar si se actualiza.
+
+Escrita desde cero en español. Las ideas de qué buscar vienen de los escáneres de [Sentry](https://github.com/getsentry/skills) y [Cisco](https://github.com/cisco-ai-defense/skill-scanner) (Apache 2.0), sin copiar su código: créditos en `escudo/CREDITOS.md`.
+
+Probada en diciembre de 2026 con ocho skills, cuatro con trampas inertes copiadas de ataques reales: pilló las cuatro y no se inventó problemas en las limpias.
+
+| Skill | Descarga |
+|---|---|
+| **escudo** (hace falta Python 3; no instala nada ni se conecta a internet) | [escudo.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v33/escudo.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `escudo` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Deja la skill que quieras revisar en una carpeta normal, abre Claude Code al lado y escribe `/escudo Me he bajado esta skill y la tengo en ./descargas. Antes de instalarla, revísamela y dime si puedo instalarla.`
+
 ## Tu contable dentro de Claude: los tickets del mes, listos para el gestor (España)
 
 Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pasas la carpeta con las fotos y los PDF de tus tickets y facturas del mes y **cuatro agentes a la vez** los revisan: uno relee cada documento y dice si vale como factura, otro calcula el IVA que puedes deducir en el 303, otro si desgrava en la renta y en qué categoría, y el último lo que falta, con los mensajes para los proveedores ya escritos. Rehace el IVA de cada línea con un script, quita duplicados, encuentra facturas a nombre de otro y te deja un **Excel de 5 hojas** con el libro registro de facturas recibidas como la plantilla de la Agencia Tributaria. **No sustituye a tu gestor**: es una preparación para autónomos en estimación directa (territorio común).
