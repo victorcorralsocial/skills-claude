@@ -4,6 +4,21 @@ Skills que hago y pruebo para mis vídeos. Casi todas son un archivo de texto co
 
 
 
+## Revisa un coche de segunda mano antes de comprarlo (España)
+
+Una skill para **Claude Code** (plan de pago de Claude, desde Pro): le pegas el anuncio de un coche y **cinco agentes a la vez** lo revisan: uno compara el precio con coches parecidos, otro mira qué suele fallar en ese motor y lo que toca cambiar, otro los papeles y la garantía, otro lo que pagas de verdad (impuestos, seguro y financiación) y el último la letra pequeña del anuncio. Te da una nota de 0 a 100, cuánto vale, cuánto ofrecer y hasta dónde subir, qué preguntar al vendedor y qué mirar en la prueba, y un **informe PDF de 6 páginas**. **No sustituye a un mecánico.**
+
+Escrita desde cero en español.
+
+Probada en diciembre de 2026 con el anuncio público de un SEAT Ateca de 2020 marcado como «súper oferta»: el precio grande solo valía financiando seis años (al contado eran 3.250 € más) y la garantía no cuadraba. Nota 50, «cuidado», en 3 minutos.
+
+| Skill | Descarga |
+|---|---|
+| **revisar-coche** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [revisar-coche.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v34/revisar-coche.zip) |
+
+### Cómo se instala
+Descomprime el zip y copia la carpeta `revisar-coche` en `~/.claude/skills/` (en Windows, `C:\Users\TU_USUARIO\.claude\skills\`). Abre Claude Code en una carpeta, escribe `/revisar-coche Quiero comprar este coche. Te pego el anuncio:` y pega el texto del anuncio debajo.
+
 ## Escudo: revisa una skill antes de instalarla
 
 Una skill para **Claude Code** (y para la app de Claude) que lee otra skill o plugin entero **sin ejecutar nada**: el SKILL.md, el README, los scripts, los archivos aparte, lo que va en base64 y los caracteres invisibles. **Cuatro revisores a la vez** miran los comandos, adónde van tus datos, los permisos que pide y si se parece a ataques documentados, y te dice en llano si **instalarla, instalarla con cuidado o no instalarla**, con el archivo y la línea. **No es una garantía al 100 %**: instala solo de fuentes que conozcas y vuelve a revisar si se actualiza.
