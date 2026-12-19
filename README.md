@@ -12,6 +12,8 @@ Escrita desde cero en español.
 
 Probada en diciembre de 2026 con el anuncio público de un SEAT Ateca de 2020 marcado como «súper oferta»: el precio grande solo valía financiando seis años (al contado eran 3.250 € más) y la garantía no cuadraba. Nota 50, «cuidado», en 3 minutos.
 
+Guía con cómo instalarla, cómo usarla, mi prueba y lo que tienes que saber: https://claude.ai/artifact/Ry6BsK6oponNVGdEG96Gur
+
 | Skill | Descarga |
 |---|---|
 | **revisar-coche** (hace falta Python 3; el PDF sale con Chrome, Edge o Brave) | [revisar-coche.zip](https://github.com/victorcorralsocial/skills-claude/releases/download/v34/revisar-coche.zip) |
